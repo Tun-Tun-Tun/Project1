@@ -1,0 +1,4 @@
+﻿  main.cpp
+E:\escapeGame\Project1\main.cpp(261,156): warning C4244: '=': conversion from 'int' to 'float', possible loss of data
+E:\escapeGame\Project1\main.cpp(284,165): warning C4244: '=': conversion from 'int' to 'float', possible loss of data
+  Project1.vcxproj -> E:\escapeGame\Project1\x64\Debug\Project1.exe

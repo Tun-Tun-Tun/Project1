@@ -533,7 +533,7 @@ class InteractiveGame {
 private:
 	sf::RectangleShape box; sf::Text titleText, targetNoteText, upcomingText, instructionText, noteLabelText, finalScoreText;
 	int currentSongIdx = 0; size_t currentStep = 0, autoPlayStep = 0;
-	bool isFinished = false, isActive = true, isAutoPlaying = false, noteActive = false, restActive = false; sf::Clock autoPlayClock, manualRestClock;
+	bool isFinished = false, isActive = false, isAutoPlaying = false, noteActive = false, restActive = false; sf::Clock autoPlayClock, manualRestClock;
 	std::vector<std::string> split(const std::string& s, char delimiter) { std::vector<std::string> tokens; std::string token; std::istringstream tokenStream(s); while (std::getline(tokenStream, token, delimiter)) tokens.push_back(token); return tokens; }
 	sf::Keyboard::Key charToKey(char c) { c = std::toupper(c); if (c >= 'A' && c <= 'Z') return static_cast<sf::Keyboard::Key>(c - 'A'); if (c >= '0' && c <= '9') return static_cast<sf::Keyboard::Key>(sf::Keyboard::Num0 + (c - '0')); return sf::Keyboard::Unknown; }
 	std::string keyToStr(sf::Keyboard::Key k) { if (k >= sf::Keyboard::A && k <= sf::Keyboard::Z) return std::string(1, (char)('A' + (k - sf::Keyboard::A))); if (k >= sf::Keyboard::Num0 && k <= sf::Keyboard::Num9) return std::string(1, (char)('0' + (k - sf::Keyboard::Num0))); return "?"; }
